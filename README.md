@@ -675,3 +675,4 @@ Made with intention by **[Erfan](https://github.com/Erfan-8910)** and **AI**
 [Deploy guide](docs/DEPLOY.md) · [Usage guide](docs/USAGE.md) · [Releases](https://github.com/Erfan-8910/Cmail/releases) · [Climind-W](https://github.com/Erfan-8910/Climind-W) · [فارسی](README.fa.md)
 
 </div>
+<!-- Trigger a fresh Cloudflare build after freeing a D1 slot. -->
